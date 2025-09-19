@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* FiveM Custom Color Palette */
+    --primary-orange: #FF5300;
+    --black: #141414;
+    --dark-gray: #191919;
+    --white: #FFFFFF;
+    
+    /* Light mode */
+    --background: var(--white);
+    --foreground: var(--black);
+    --card: var(--white);
+    --card-foreground: var(--black);
+    --popover: var(--white);
+    --popover-foreground: var(--black);
+    --primary: var(--primary-orange);
+    --primary-foreground: var(--white);
+    --secondary: var(--dark-gray);
+    --secondary-foreground: var(--white);
+    --muted: var(--dark-gray);
+    --muted-foreground: var(--dark-gray);
+    --accent: var(--primary-orange);
+    --accent-foreground: var(--white);
+    --destructive: #dc2626;
+    --destructive-foreground: var(--white);
+    --border: var(--dark-gray);
+    --input: var(--dark-gray);
+    --ring: var(--primary-orange);
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* Dark mode */
+    --background: var(--black);
+    --foreground: var(--white);
+    --card: var(--black);
+    --card-foreground: var(--white);
+    --popover: var(--black);
+    --popover-foreground: var(--white);
+    --primary: var(--primary-orange);
+    --primary-foreground: var(--white);
+    --secondary: var(--dark-gray);
+    --secondary-foreground: var(--white);
+    --muted: var(--dark-gray);
+    --muted-foreground: var(--dark-gray);
+    --accent: var(--primary-orange);
+    --accent-foreground: var(--white);
+    --destructive: #dc2626;
+    --destructive-foreground: var(--white);
+    --border: var(--dark-gray);
+    --input: var(--dark-gray);
+    --ring: var(--primary-orange);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-[#191919];
+  }
+  body {
+    @apply bg-white dark:bg-[#141414] text-[#141414] dark:text-white;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-white dark:bg-[#141414];
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-[#191919] rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-[#FF5300];
+}
+
+/* Smooth transitions */
+* {
+  @apply transition-colors;
+}
